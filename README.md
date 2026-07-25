@@ -1,4 +1,4 @@
 # apnacollege-demo
 This is my first repository.
 <br>
-Author-Sudhipriya Debata
+Author-Sudhipriya {Apna College}
